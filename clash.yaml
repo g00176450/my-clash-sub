@@ -1,39 +1,12 @@
-# auto: update 2026-12-19_23:51 UTC
+# auto: update 2026-12-20_06:14 UTC
 mixed-port: 7890
 mode: rule
 log-level: info
 allow-lan: false
 proxies:
-- name: Free VMESS Proxy Server01
-  port: 80
-  uuid: e63a1646-226e-531a-996e-9836439aa495
-  server: 167.179.90.70
-  cipher: auto
-  alterId: 0
-  type: vmess
-  network: http
-  http-opts:
-    method: GET
-    path:
-    - /
-    headers:
-      Host:
-      - www.cloudflare.com
-      - www.amazon.com
-      - bing.com
-      User-Agent:
-      - Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko)
-        Chrome/55.0.2883.75 Safari/537.36
-      - Mozilla/5.0 (iPhone; CPU iPhone OS 10_0_2 like Mac OS X) AppleWebKit/601.1
-        (KHTML, like Gecko) CriOS/53.0.2785.109 Mobile/14A456 Safari/601.1.46
-      Connection:
-      - keep-alive
-      Accept-Encoding:
-      - gzip
-      - deflate
 - name: Free VMESS Proxy Server00
   port: 80
-  uuid: 959af078-92e0-5fff-8665-198f247a0dff
+  uuid: 7fe9c051-cd6b-5e23-9e90-d72693c60c96
   server: 139.180.190.156
   cipher: auto
   alterId: 0
@@ -63,12 +36,10 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - Free VMESS Proxy Server01
   - Free VMESS Proxy Server00
 - name: AUTO
   type: url-test
   proxies:
-  - Free VMESS Proxy Server01
   - Free VMESS Proxy Server00
   url: http://www.gstatic.com/generate_204
   interval: 300
