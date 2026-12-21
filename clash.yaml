@@ -1,4 +1,4 @@
-# auto: update 2026-12-21_07:12 UTC
+# auto: update 2026-12-21_18:53 UTC
 mixed-port: 7890
 mode: rule
 log-level: info
@@ -6,7 +6,7 @@ allow-lan: false
 proxies:
 - name: Free VMESS Proxy Server01
   port: 80
-  uuid: 07636b5b-8247-5511-9868-fa3c36ae842c
+  uuid: 204010f3-3308-5a98-b446-17d04cd49e47
   server: 45.32.11.162
   cipher: auto
   alterId: 0
@@ -33,7 +33,7 @@ proxies:
       - deflate
 - name: Free VMESS Proxy Server00
   port: 80
-  uuid: 1eebeeb4-af8f-54c1-a258-0faaee642470
+  uuid: 66f15828-7cb0-5d92-9946-2e05e721085a
   server: 139.180.190.156
   cipher: auto
   alterId: 0
